@@ -13,6 +13,9 @@ The repository is an initial knowledge baseline. It defines review questions, ev
 - [Incident management](docs/incidents.md)
 - [Observability](docs/observability.md)
 - [Performance and the one-million-request exercise](docs/performance.md)
+- [Evidence-gated roadmap](ROADMAP.md)
+- [Execution plan](PLAN.md)
+- [Production engineering diagrams](docs/diagrams.md)
 
 Each guide separates goals, controls, measurements, and failure conditions. Recommendations must be adapted to the system's workload, risk, ownership model, and recovery objectives.
 
