@@ -1,0 +1,1 @@
+{"name":"steady-state","requests":1000,"concurrency":10,"delayMs":10,"failureEvery":0,"timeoutMs":1000,"stopErrorRate":0.01}

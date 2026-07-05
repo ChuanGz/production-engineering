@@ -1,0 +1,1 @@
+{"name":"burst","requests":2000,"concurrency":50,"delayMs":10,"failureEvery":0,"timeoutMs":1000,"stopErrorRate":0.01}

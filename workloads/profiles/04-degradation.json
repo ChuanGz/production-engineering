@@ -1,0 +1,1 @@
+{"name":"dependency-degradation","requests":500,"concurrency":10,"delayMs":100,"failureEvery":10,"timeoutMs":1000,"stopErrorRate":0.15}

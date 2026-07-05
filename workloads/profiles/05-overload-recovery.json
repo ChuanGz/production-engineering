@@ -1,0 +1,1 @@
+{"name":"overload-recovery","requests":5000,"concurrency":100,"delayMs":50,"failureEvery":0,"timeoutMs":500,"stopErrorRate":0.05}

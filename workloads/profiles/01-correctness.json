@@ -1,0 +1,1 @@
+{"name":"correctness","requests":20,"concurrency":1,"delayMs":5,"failureEvery":0,"timeoutMs":1000,"stopErrorRate":0}
