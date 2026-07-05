@@ -1,0 +1,5 @@
+**/bin/
+**/obj/
+results/**/*.json
+!results/schema.json
+.DS_Store

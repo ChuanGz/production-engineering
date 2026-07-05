@@ -9,8 +9,9 @@ permissions:
   contents: read
 
 jobs:
-  documentation:
+  evidence:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
       - uses: DavidAnson/markdownlint-cli2-action@v23
@@ -20,3 +21,9 @@ jobs:
         with:
           args: --no-progress --max-retries 2 "**/*.md"
           fail: true
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - run: dotnet restore ProductionEngineering.sln --locked-mode
+      - run: dotnet build ProductionEngineering.sln --configuration Release --no-restore
+      - run: dotnet test ProductionEngineering.sln --configuration Release --no-build

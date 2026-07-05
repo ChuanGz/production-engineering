@@ -4,9 +4,10 @@ A practical, vendor-neutral playbook for scaling, security, incident response, o
 
 ## Status
 
-The repository now includes a minimum production evidence contract. A controlled
-reference service and measured exercises remain required before the guidance can
-claim reproducible operational evidence.
+The repository includes a minimum production evidence contract and a controlled
+reference service with correlation, metrics, traces, health, injected dependency
+latency, failure, and recovery tests. Measured workload exercises remain the next
+evidence gate.
 
 ## What this repository covers
 
@@ -23,9 +24,24 @@ claim reproducible operational evidence.
 
 Each guide separates goals, controls, measurements, and failure conditions. Recommendations must be adapted to the system's workload, risk, ownership model, and recovery objectives.
 
-## Setup and usage
+## Run the reference service
 
-No build or runtime setup is required. Start with the guide matching the current production problem, record the system context and baseline, then define measurable acceptance and stop conditions before making changes.
+Requires the .NET 8 SDK.
+
+```bash
+dotnet run --project src/ReferenceService
+```
+
+The controlled critical path is `GET /critical-flow?delayMs=10`. Add
+`failure=error` to inject a dependency failure. Validate the instrumentation and
+recovery contract with:
+
+```bash
+dotnet test ProductionEngineering.sln
+```
+
+This service is an operational laboratory, not a production application or a
+performance claim.
 
 ## Contribution
 
