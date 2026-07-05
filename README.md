@@ -4,7 +4,9 @@ A practical, vendor-neutral playbook for scaling, security, incident response, o
 
 ## Status
 
-The repository is an initial knowledge baseline. It defines review questions, evidence requirements, and an example high-volume workload target; it does not certify any system or claim that a specific implementation has handled one million requests.
+The repository now includes a minimum production evidence contract. A controlled
+reference service and measured exercises remain required before the guidance can
+claim reproducible operational evidence.
 
 ## What this repository covers
 
@@ -16,6 +18,8 @@ The repository is an initial knowledge baseline. It defines review questions, ev
 - [Evidence-gated roadmap](ROADMAP.md)
 - [Execution plan](PLAN.md)
 - [Production engineering diagrams](docs/diagrams.md)
+- [Production evidence pack](evidence/README.md)
+- [Production review template](evidence/review-template.md)
 
 Each guide separates goals, controls, measurements, and failure conditions. Recommendations must be adapted to the system's workload, risk, ownership model, and recovery objectives.
 
