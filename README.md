@@ -50,3 +50,9 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing significant work. Repor
 ## License
 
 Licensed under the [MIT License](LICENSE).
+
+## Evidence & Workload Artifacts
+
+- `evidence/`: production evidence packs and verification records.
+- `results/`: benchmark and workload run outputs.
+- Pairs with [Engineering Playbook](https://github.com/ChuanGz/engineering-playbook) and [AI Engineering Playbook](https://github.com/ChuanGz/ai-playbook).
